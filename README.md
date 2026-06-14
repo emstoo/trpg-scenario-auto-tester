@@ -46,3 +46,8 @@ uv run -m src.main scenarios/sample_1.md --max-turns 50
 補足: 構造化出力は現行 CLI の `--json-schema` が空応答になるため使わず、プロンプトで JSON を指示し応答から抽出する方式にしている。
 CoC7 のルール (能力値のダイス式、HP や SAN などの派生値の計算、成功判定やファンブルの基準) は `src/dice.py` と `src/character.py` に実装済みである。
 `scenarios/` の 2 本は本リポジトリ用に新規作成したオリジナルシナリオである。
+
+## ライセンス
+
+MIT License。詳細は `LICENSE` を参照のこと。
+クトゥルフ神話 TRPG はゲームメカニクスのみを利用しており、Chaosium 社の著作物 (ルール本文やシナリオ) は含まない。
